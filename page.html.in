@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Dribbble Designers Scraper JSON schema explorer for Apify</title>
+<meta name="description" content="Check Dribbble Designers Scraper JSON locally. Inspect 14 fields, simulate duplicate profiles and calculate per-directory limits and Apify event charges.">
+<link rel="icon" href="data:,">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Dribbble Designers Scraper JSON schema explorer","applicationCategory":"DeveloperApplication","operatingSystem":"Any with a modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"isRelatedTo":{"@type":"SoftwareApplication","name":"Dribbble Designers Scraper","url":"https://apify.com/benthepythondev/dribbble-designers-scraper"}}</script>
+<style>@@theme.css@@</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<strong><svg width="30" height="28" viewBox="0 0 30 28" aria-hidden="true"><path fill="#aa2455" d="M1 1h16v16H1z"/><path fill="#1c4560" d="M12 11h16v16H12z"/><path fill="white" d="M12 11h5v6h-5z"/></svg> Schema explorer</strong>
+<a href="https://apify.com/benthepythondev/dribbble-designers-scraper" target="_blank" rel="noreferrer">View Actor on Apify</a>
+</div></header>
+<main class="wrap">
+<h1>Dribbble Designers Scraper</h1>
+<p class="intro">Check your JSON and estimate the row count. Everything runs locally.</p>
+<noscript>Enable JavaScript to check your JSON. This file works offline.</noscript>
+<div class="desk">
+<section class="editor">
+<div class="bar"><h2><label for="payload">Input JSON</label></h2><button id="reset">Reset example</button></div>
+<textarea id="payload" aria-describedby="status" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+<div class="bar actions"><span id="status" role="status"></span><button id="save" class="primary">Save input.json</button></div>
+<details><summary>Input schema and defaults</summary>
+<p>Both fields are optional. The Actor reads the first 20 directory URLs. The published schema omits that limit. This editor also rejects empty lists, unknown keys and URLs outside the designer directory.</p>
+<pre id="schema"></pre></details>
+</section>
+<section class="results">
+<div class="bar"><h2>Run estimate</h2><label>Plan <select id="tier" aria-label="Apify plan"></select></label></div>
+<div id="estimate" aria-live="polite">
+<div class="bar metric"><strong id="rows"></strong><strong id="cost"></strong></div>
+<p id="formula"></p>
+<p id="charges"></p>
+</div>
+<p class="note">At full capacity with 4 GB of memory. Actual results depend on available cards and overlap.</p>
+<hr>
+<div class="bar"><h2>Where duplicates go</h2></div>
+<p>Try a limit per URL on two fictional directories.</p>
+<div class="simulation"><label for="limit">Limit</label><input id="limit" type="range" min="1" max="4" value="3"><output for="limit" id="value"></output></div>
+<div id="diagram"></div>
+<p id="outcome" role="status"></p>
+</section>
+</div>
+<div class="tools" role="group" aria-label="Reference">
+<button id="fieldsTab" aria-pressed="true">Output fields (14)</button><button id="codeTab" aria-pressed="false">Python example</button>
+</div>
+<section id="fields">
+<label for="filter">Find a field</label> <input id="filter" type="search" placeholder="Try skills or profile">
+<dl id="dictionary"></dl>
+</section>
+<section id="code" hidden>
+<h2>Check the live Apify schema</h2>
+<p>Save the input and Python file in the same folder. Run <code>python3 check.py</code> there. The script reads public build metadata and checks your file locally. It never uploads your input or starts the Actor.</p>
+<button id="python" class="primary">Save check.py</button>
+<pre id="script"></pre>
+</section>
+<footer>Apify build 1.0.1. Prices checked 18 December 2026. Dribbble restricts scraping. Obtain permission before collecting data. This independent tool only checks inputs.</footer>
+</main>
+<script>const bundle = @@bundle@@;
+@@model.js@@
+@@app.js@@</script>
+</body></html>

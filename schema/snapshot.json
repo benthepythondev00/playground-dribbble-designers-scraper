@@ -1,0 +1,21 @@
+{
+  "actor": "benthepythondev/dribbble-designers-scraper",
+  "id": "TbAwadH9sRIprGcKf",
+  "build": "1.0.1",
+  "buildId": "WoFcMAOiIV1caIa4Q",
+  "memory": 4096,
+  "pricing": {
+    "apify-actor-start": {
+      "FREE": 5e-05,
+      "BRONZE": 4.5e-05,
+      "SILVER": 4.25e-05,
+      "GOLD": 4e-05
+    },
+    "apify-default-dataset-item": {
+      "FREE": 0.003,
+      "BRONZE": 0.0027,
+      "SILVER": 0.00255,
+      "GOLD": 0.0024
+    }
+  }
+}

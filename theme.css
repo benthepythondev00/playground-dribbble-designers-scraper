@@ -1,0 +1,85 @@
+@font-face{font-family:Plex;src:url(data:font/woff2;base64,@@font@@) format("woff2");font-weight:100 700}
+:root{--ink:#172e40;--accent:#a42050;--line:#cdd7de;--muted:#4b6170;--paper:#f4f7f9}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.5 Plex,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1112px,92%);margin:auto}
+header{border-bottom:1px solid var(--line)}
+.bar,header strong,.simulation,.tools,.track{display:flex;align-items:center;gap:12px}
+.bar{justify-content:space-between;min-height:48px}
+header .bar{min-height:68px}
+header strong{font-size:18px}
+h1,h2,p,pre{margin:0}
+h1{font-size:clamp(29px,4vw,42px);line-height:1.13;letter-spacing:-.032em;margin:36px 0 8px}
+h2{font-size:20px;letter-spacing:-.02em}
+p,footer{max-width:72ch;color:var(--muted)}
+.intro{font-size:18px;margin-bottom:28px}
+button,input,select{font:inherit;color:inherit;min-height:44px}
+button,summary,a,select,input[type=range]{cursor:pointer}
+a,button,summary{color:var(--accent);font-weight:600;text-underline-offset:4px}
+button{border:0;background:none;padding:0 10px;transition:background .15s;border-radius:5px}
+button:hover,summary:hover{background:#fff0f5}
+.primary{color:white;background:var(--accent);padding:0 17px;white-space:nowrap}
+.primary:hover{background:#82183f}
+button:disabled{background:var(--muted);cursor:default}
+input,select{border:1px solid #899eac;padding:0 10px;border-radius:5px;background:white}
+select{margin-left:7px}
+:focus-visible{outline:3px solid #1672b9;outline-offset:3px}
+::selection{background:#ffd4e1;color:#232636}
+.desk{display:grid;grid-template-columns:1.12fr 1fr;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.desk section{padding:18px 26px 22px;min-width:0}
+.editor{border-right:1px solid var(--line)}
+textarea,code,pre,dt{font:14px/1.7 "SFMono-Regular",Consolas,"Liberation Mono",monospace}
+textarea,pre{display:block;width:100%;margin:12px 0;padding:16px;border:0;border-radius:6px;overflow-wrap:anywhere;white-space:pre-wrap;background:var(--ink);color:#e8f4fd}
+textarea{resize:vertical;min-height:244px;caret-color:#fff}
+.actions{font-size:15px}
+#status{color:#17634f;font-weight:600}
+#status.error{color:#a41632}
+details{margin-top:16px;border-top:1px solid var(--line)}
+summary{padding:13px 0}
+.results{background:var(--paper)}
+.metric{font-size:clamp(24px,3vw,32px);letter-spacing:-.03em;margin:10px 0 0}
+#cost{color:var(--accent)}
+#formula,#charges,.note,#outcome{font-size:15px;margin-top:4px}
+.note{margin-top:10px}
+hr{border:none;border-top:1px solid var(--line);margin:18px 0 4px}
+.simulation{margin:5px 0}
+input[type=range]{flex:1;min-width:0;accent-color:var(--accent);padding:0}
+output{font-weight:700;min-width:1em}
+.track{margin-bottom:6px;gap:6px}
+.track b{width:5.5em;font-size:14px;font-weight:500}
+.track span{background:#285975;color:white;flex:1;text-align:center;border-radius:3px;font-weight:600;padding:3px}
+.track .duplicate{background:#f9dbe6;color:#881744;text-decoration:line-through 2px}
+.track .past{background:#e0e7eb;color:#475b67;border:1px dashed #778b98;padding:2px}
+#outcome{color:var(--ink);margin-top:10px}
+.tools{border-bottom:1px solid var(--line);margin:28px 0 20px}
+.tools button{color:var(--muted);border-radius:0;border-bottom:3px solid transparent}
+.tools [aria-pressed=true]{color:var(--accent);border-color:currentColor}
+#filter{margin-left:8px;max-width:100%}
+dl>div{display:grid;grid-template-columns:200px 160px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+dt{font-weight:700;overflow-wrap:anywhere}
+dd{margin:0;color:var(--muted)}
+#code p,#code pre{margin:14px 0}
+footer{padding:28px 0 44px;font-size:14px}
+@media(max-width:900px){
+ .desk{grid-template-columns:1fr}
+ .editor{border-right:none;border-bottom:1px solid var(--line)}
+ dl>div{grid-template-columns:1fr auto}
+ dd:last-child{grid-column:1/-1}
+}
+@media(max-width:560px){
+ header strong,header a{font-size:14px;gap:6px}
+ header .bar{min-height:56px}
+ header svg{width:22px}
+ h1{margin-top:24px}
+ .intro{font-size:16px;margin-bottom:18px}
+ .desk section{padding:10px 14px 12px}
+ h2{font-size:18px}
+ textarea{min-height:255px;font-size:13px;padding:10px}
+ .actions{flex-wrap:wrap;gap:8px}
+ .primary{padding:0 12px}
+ button,.tools button{font-size:15px}
+ #filter{margin-left:0;width:100%}
+ .tools{gap:0}
+ .track b{width:4.7em}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}

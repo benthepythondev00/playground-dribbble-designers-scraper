@@ -1,0 +1,30 @@
+{
+  "title": "Dribbble Designers Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchUrls": {
+      "title": "Dribbble designer directory URLs",
+      "type": "array",
+      "description": "Paste Dribbble designer directory URLs with the location or skill filters you need.",
+      "editor": "stringList",
+      "default": [
+        "https://dribbble.com/designers?location=Berlin"
+      ],
+      "prefill": [
+        "https://dribbble.com/designers?location=Berlin"
+      ]
+    },
+    "maxResults": {
+      "title": "Maximum designers per URL",
+      "type": "integer",
+      "description": "Maximum unique designer cards returned from each directory URL.",
+      "default": 10,
+      "prefill": 10,
+      "minimum": 1,
+      "maximum": 30,
+      "editor": "number"
+    }
+  },
+  "required": []
+}

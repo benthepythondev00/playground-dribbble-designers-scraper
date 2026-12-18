@@ -1,0 +1,62 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Designer profiles",
+      "transformation": {
+        "fields": [
+          "name",
+          "username",
+          "location",
+          "response_time",
+          "is_pro",
+          "skills",
+          "profile_url",
+          "avatar_url",
+          "shot_urls"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "username": {
+            "label": "Username",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "response_time": {
+            "label": "Response time",
+            "format": "text"
+          },
+          "is_pro": {
+            "label": "PRO",
+            "format": "boolean"
+          },
+          "skills": {
+            "label": "Skills",
+            "format": "array"
+          },
+          "profile_url": {
+            "label": "Profile",
+            "format": "link"
+          },
+          "avatar_url": {
+            "label": "Avatar",
+            "format": "image"
+          },
+          "shot_urls": {
+            "label": "Portfolio shots",
+            "format": "array"
+          }
+        }
+      }
+    }
+  }
+}

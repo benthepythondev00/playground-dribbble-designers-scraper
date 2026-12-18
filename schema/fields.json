@@ -1,0 +1,16 @@
+{
+  "id": ["string or null", "First choice for detecting the same designer across directories."],
+  "username": ["string or null", "Public handle from the card."],
+  "name": ["string", "Display name. Different designers can share a name."],
+  "location": ["string or null", "A subtitle that may show a rate instead of a city."],
+  "response_time": ["string or null", "A display label, not a duration in seconds."],
+  "is_pro": ["boolean", "True when the card shows the Pro badge."],
+  "skills": ["string[]", "Skill labels in first-seen order, with repeats removed."],
+  "profile_url": ["string", "Used for matching when the designer ID is missing."],
+  "avatar_url": ["string or null", "May be absent on the directory card."],
+  "shot_urls": ["string[]", "Portfolio links visible on this card."],
+  "shot_image_urls": ["string[]", "Preview images. Do not assume one per shot URL."],
+  "search_url": ["string", "First directory that contributed this row."],
+  "source": ["string", "The source label is Dribbble."],
+  "scraped_at": ["string", "Extraction time in UTC, not the profile update date."]
+}
